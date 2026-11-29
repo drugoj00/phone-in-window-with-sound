@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Nepogoda / Моя Непогода</title>
+<meta name="description" content="Weather, clock widgets and live wallpapers for Android, Android TV and TV boxes. No ads.">
+<link rel="icon" href="https://raw.githubusercontent.com/drugoj00/nepogoda/main/icon.png">
+<style>
+:root{--bg:#0d1b1e;--panel:#15272b;--text:#e8f2f3;--soft:#9fb6b9;--accent:#2dd4bf;--on:#06201d}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:16px}
+a{color:var(--accent)}
+.langs{display:flex;gap:8px;justify-content:flex-end}
+.langs button{background:var(--panel);color:var(--text);border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
+.langs button.on{background:var(--accent);color:var(--on)}
+header{text-align:center}
+header img{width:120px;height:120px}
+.banner{width:100%;max-width:640px;height:auto;border-radius:10px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;border-radius:8px;padding:12px 22px;margin:6px}
+.card{background:var(--panel);border-radius:10px;padding:14px 18px;margin:14px 0}
+h2{color:var(--accent);font-size:19px;margin:6px 0 10px}
+.shots{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.shots img{border-radius:8px;height:auto}
+.shots .ph{width:215px}.shots .tv{width:100%;max-width:440px}
+code{word-break:break-all}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="langs"><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="uk">UK</button></div>
+<header>
+<img src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/icon.png" alt="">
+<h1 data-i="name"></h1>
+<p data-i="slogan"></p>
+<img class="banner" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/banner.png" alt="">
+<p><a class="btn" id="dl" href="https://github.com/drugoj00/nepogoda/releases/latest" data-i="dl"></a><a class="btn" href="https://github.com/drugoj00/nepogoda">GitHub</a></p>
+<p><a href="https://drugoj00.github.io/" data-i="all"></a> · <a href="https://t.me/PhoneInWindowSound">Telegram</a></p>
+</header>
+<div class="card"><h2 data-i="featsh"></h2><ul id="feats"></ul></div>
+<div class="card"><h2 data-i="shotsh"></h2><div class="shots"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p1_widget.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p2_forecast.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p3_days.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p4_wallpaper.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p5_internet.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p6_widget_setup.png" alt="" loading="lazy"><img class="ph" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/p7_fonts.png" alt="" loading="lazy"><img class="tv" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/t1_forecast.png" alt="" loading="lazy"><img class="tv" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/t2_day.png" alt="" loading="lazy"><img class="tv" src="https://raw.githubusercontent.com/drugoj00/nepogoda/main/screenshots/t3_rain.png" alt="" loading="lazy"></div></div>
+<div class="card"><h2 data-i="reqh"></h2><div id="req"></div></div>
+<div class="card"><h2 data-i="privh"></h2><p data-i="priv"></p></div>
+<div class="card" id="donate"><h2 data-i="suph"></h2><p data-i="sup"></p>
+<p><a class="btn" href="https://secure.wayforpay.com/button/bba92579a4647" data-i="card"></a></p>
+<p><span data-i="usdt"></span> <code>TXk32CLkwJryTqhmkw6urcM5CacJgPsSpJ</code></p></div>
+</div>
+<script>
+var I18N = {"en": {"name": "My Nepogoda", "slogan": "Weather, clock widgets and live wallpapers for Android phones, Android TV and TV boxes. No ads.", "feats": ["Forecast: now, by hours and by days (each day opens into night, morning, day and evening)", "16 weather sources and an Auto mode: 9 work without a key, 7 need your own key", "Widgets in 10 sizes and 10 looks; forecast by days, by hours or every 3 hours", "38 fonts for the clock and the text, your own TTF or OTF file, 6 weather icon sets, colors and backgrounds", "Your own app on a tap on the clock, the weather or the date", "Live wallpapers with sun, moon phases, stars, clouds, rain, snow, storm, fog and frost; every effect has its own settings", "Wallpapers from the internet: picture of the day or random (Wikimedia Commons, NASA, Openverse; Pexels and Unsplash with your key)", "Weather in the notification bar with the temperature on the icon", "Update interval from 15 minutes to 12 hours or manual", "Works with touch and with a TV remote; dark and light theme"], "featsh": "Features", "shotsh": "Screenshots", "reqh": "Requirements", "req": ["Android 6.0 or newer. Tested on Android 17 (emulator) and Android 6 TV (emulator); installed on a Samsung phone and a TV box, where only part of the features was checked. Widgets on TV were not tested.", "Built-in photos: Wikimedia Commons, CC0 and public domain. Fonts: SIL Open Font License and Apache 2.0."], "privh": "What is sent to the internet", "priv": "Weather and wallpapers come from the services listed above. They receive the place you ask about and your IP address. If no city is set, the place is detected by IP address (ipwho.is, ipapi.co or geojs.io).", "suph": "Support the project", "sup": "The app is free. If you find it useful, you can support development with a bank card, Google Pay or USDT. For USDT use the TRON (TRC20) network only: coins sent over another network are lost.", "dl": "Download for Android", "all": "All our programs", "card": "Card or Google Pay", "usdt": "USDT (TRON TRC20 network only):"}, "ru": {"name": "Моя Непогода", "slogan": "Погода, виджеты с часами и живые обои для телефонов на Android, Android TV и приставок. Без рекламы.", "feats": ["Прогноз: сейчас, по часам и по дням (каждый день раскрывается на ночь, утро, день и вечер)", "16 источников погоды и режим «Авто»: 9 работают без ключа, для 7 нужен ваш ключ", "Виджеты 10 размеров и 10 видов; прогноз по дням, по часам или через 3 часа", "38 шрифтов для часов и текста, свой файл TTF или OTF, 6 наборов значков погоды, цвета и подложки", "Своя программа по нажатию на часы, на погоду и на дату", "Живые обои: солнце, фазы луны, звёзды, облака, дождь, снег, гроза, туман и мороз; у каждого явления свои настройки", "Обои из интернета: картинка дня или случайная (Wikimedia Commons, NASA, Openverse; Pexels и Unsplash с вашим ключом)", "Погода в строке уведомлений с градусами на значке", "Обновление погоды от 15 минут до 12 часов или вручную", "Управление пальцем и пультом; тёмная и светлая тема"], "featsh": "Возможности", "shotsh": "Снимки", "reqh": "Требования", "req": ["Android 6.0 и новее. Проверено на Android 17 (эмулятор) и телевизоре Android 6 (эмулятор); установлено на телефоне Samsung и на приставке, там проверена только часть возможностей. Виджеты на телевизоре не проверялись.", "Встроенные фото: Wikimedia Commons, CC0 и общественное достояние. Шрифты: SIL Open Font License и Apache 2.0."], "privh": "Что уходит в интернет", "priv": "Погода и обои берутся у перечисленных служб. Они получают запрошенное место и ваш IP-адрес. Если город не задан, место определяется по IP-адресу (ipwho.is, ipapi.co или geojs.io).", "suph": "Поддержать проект", "sup": "Программа бесплатная. Если она пригодилась, разработку можно поддержать картой, Google Pay или USDT. Для USDT используйте только сеть TRON (TRC20): монеты, отправленные по другой сети, пропадут.", "dl": "Скачать для Android", "all": "Все наши программы", "card": "Картой или Google Pay", "usdt": "USDT (только сеть TRON TRC20):"}, "uk": {"name": "Моя Негода", "slogan": "Погода, віджети з годинником і живі шпалери для телефонів на Android, Android TV та приставок. Без реклами.", "feats": ["Прогноз: зараз, по годинах і по днях (кожен день розкривається на ніч, ранок, день і вечір)", "16 джерел погоди та режим «Авто»: 9 працюють без ключа, для 7 потрібен ваш ключ", "Віджети 10 розмірів і 10 виглядів; прогноз по днях, по годинах або через 3 години", "38 шрифтів для годинника й тексту, свій файл TTF або OTF, 6 наборів значків погоди, кольори та підкладки", "Своя програма по натисканню на годинник, на погоду й на дату", "Живі шпалери: сонце, фази місяця, зорі, хмари, дощ, сніг, гроза, туман і мороз; у кожного явища свої налаштування", "Шпалери з інтернету: картинка дня або випадкова (Wikimedia Commons, NASA, Openverse; Pexels та Unsplash з вашим ключем)", "Погода в рядку сповіщень з градусами на значку", "Оновлення погоди від 15 хвилин до 12 годин або вручну", "Керування пальцем і пультом; темна та світла тема"], "featsh": "Можливості", "shotsh": "Знімки", "reqh": "Вимоги", "req": ["Android 6.0 і новіший. Перевірено на Android 17 (емулятор) і телевізорі Android 6 (емулятор); встановлено на телефоні Samsung і на приставці, там перевірено лише частину можливостей. Віджети на телевізорі не перевірялися.", "Вбудовані фото: Wikimedia Commons, CC0 та суспільне надбання. Шрифти: SIL Open Font License та Apache 2.0."], "privh": "Що йде в інтернет", "priv": "Погода й шпалери беруться в перелічених служб. Вони отримують місце, про яке запитуєте, і вашу IP-адресу. Якщо місто не задане, місце визначається за IP-адресою (ipwho.is, ipapi.co або geojs.io).", "suph": "Підтримати проєкт", "sup": "Програма безкоштовна. Якщо вона стала в пригоді, розробку можна підтримати карткою, Google Pay або USDT. Для USDT використовуйте лише мережу TRON (TRC20): монети, надіслані іншою мережею, зникнуть.", "dl": "Завантажити для Android", "all": "Усі наші програми", "card": "Карткою або Google Pay", "usdt": "USDT (лише мережа TRON TRC20):"}};
+function setLang(l){
+  var d = I18N[l]; if (!d) return;
+  document.documentElement.lang = l;
+  var e = document.querySelectorAll("[data-i]");
+  for (var i = 0; i < e.length; i++) e[i].textContent = d[e[i].getAttribute("data-i")];
+  var f = document.getElementById("feats"); f.textContent = "";
+  d.feats.forEach(function(x){ var li = document.createElement("li"); li.textContent = x; f.appendChild(li); });
+  var r = document.getElementById("req"); r.textContent = "";
+  d.req.forEach(function(x){ var p = document.createElement("p"); p.textContent = x; r.appendChild(p); });
+  var b = document.querySelectorAll(".langs button");
+  for (var j = 0; j < b.length; j++) b[j].className = b[j].getAttribute("data-l") === l ? "on" : "";
+  try { localStorage.setItem("piws-lang", l); } catch (err) {}
+}
+(function(){
+  var b = document.querySelectorAll(".langs button");
+  for (var i = 0; i < b.length; i++) b[i].addEventListener("click", function(){ setLang(this.getAttribute("data-l")); });
+  var l = null; try { l = localStorage.getItem("piws-lang"); } catch (e) {}
+  if (!I18N[l]) { var n = (navigator.language || "en").slice(0, 2).toLowerCase(); l = n === "uk" ? "uk" : (n === "ru" || n === "be" ? "ru" : "en"); }
+  setLang(l);
+  try { var x = new XMLHttpRequest(); x.open("GET", "https://api.github.com/repos/drugoj00/nepogoda/releases/latest"); x.onload = function(){ try { var a = JSON.parse(x.responseText).assets || []; for (var i = 0; i < a.length; i++) if (/\.apk$/i.test(a[i].name)) { document.getElementById("dl").href = a[i].browser_download_url; break; } } catch (e) {} }; x.send(); } catch (e) {}
+})();
+</script>
+</body>
+</html>
