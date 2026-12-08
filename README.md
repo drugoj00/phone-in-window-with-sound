@@ -6,15 +6,24 @@
 
 # Phone in Window with Sound
 
-Shows the real screen of an Android phone in a window on a Windows PC. You can click with the mouse, type on the keyboard and listen to the phone's sound through the computer. Apps keep running on the phone itself; the computer only shows the screen and sends your input, so banking apps, messengers and everything else behave as usual.
+Shows the real screen of an Android phone in a window on a Windows PC. You can click with the mouse, type on the keyboard and, if you like, listen to the phone's sound through the computer. Apps keep running on the phone itself; the computer only shows the screen and sends your input, so banking apps, messengers and everything else behave as usual.
 
 ⭐ If the program is useful, please star this repository: it costs nothing and helps other people find it.
 
 ## Download
 
-**Current version: 7.0.** **[Latest version: PhoneInWindowWithSound-7.0.exe](https://github.com/drugoj00/phone-in-window-with-sound/releases/latest)** (Assets section). [All versions](https://github.com/drugoj00/phone-in-window-with-sound/releases).
+**Current version: 8.0.** **[Latest version: PhoneInWindowWithSound-8.0.exe](https://github.com/drugoj00/phone-in-window-with-sound/releases/latest)** (Assets section). [All versions](https://github.com/drugoj00/phone-in-window-with-sound/releases).
 
 The installer already contains scrcpy with audio, so you don't need the internet to install on 64-bit Windows (on 32-bit Windows and Windows on ARM64 it downloads scrcpy from github.com once), and administrator rights are optional. The SHA-256 checksum of the file is listed in the description of each release. The installer works on Windows 10 and 11. The program is available in English, Ukrainian and Russian and picks the language from your Windows language.
+
+## What is new in version 8.0
+
+Speaker button in the window strip: turns the phone sound on the computer on and off  
+By default the computer is silent and the sound stays on the phone; the choice is remembered for each device
+
+**Fixed:**  
+Checking for updates works even when GitHub temporarily refuses  
+The progress bar fills up as the work goes on
 
 ## What is new in version 7.0
 
@@ -122,7 +131,7 @@ The installer already contains scrcpy with audio, so you don't need the internet
 ## Features
 
 - Mouse and keyboard: a click works as a tap, the wheel scrolls, and you can type straight into the phone's text fields.
-- Phone sound on the computer: Android 11 and newer out of the box, Android 10 through the small sndcpy app (installed automatically). There is no sound on Android 9 and older.
+- Phone sound on the computer, turned on with the speaker button (by default it stays on the phone): Android 11 and newer out of the box, Android 10 through the small sndcpy app (installed automatically). There is no sound on Android 9 and older.
 - Six buttons beside the window: Copy, Paste (text in any language), Rotate, Turn off screen (turns off the phone's screen), Tools and About / Support. In a portrait window they sit in a vertical strip to the right of the window (in the colour of its title bar), in landscape in the title bar. The window opens in the same orientation as the connected phone.
 - Tools menu: screenshot, screen recording with sound, phone files (download and send), apps (launch, stop, uninstall), install APK, connect over Wi-Fi in one click (the phone is remembered). You can also drag an .apk file onto the phone window: the app gets installed; any other file goes to the phone's "Download" folder.
 - The phone does not fall asleep or lock while the window is open; the picture and sound don't drop out.
