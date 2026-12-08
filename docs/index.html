@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Phone in Window with Sound","alternateName":["Телефон в окне со звуком","Телефон у вікні зі звуком"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"7.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/drugoj00/phone-in-window-with-sound/releases/latest","url":"https://drugoj00.github.io/phone-in-window-with-sound/","image":"https://drugoj00.github.io/phone-in-window-with-sound/social.png?v=11","description":"Android phone screen in a Windows window, with sound, mouse and keyboard. Free, built on scrcpy."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Phone in Window with Sound","alternateName":["Телефон в окне со звуком","Телефон у вікні зі звуком"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","softwareVersion":"8.0","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/drugoj00/phone-in-window-with-sound/releases/latest","url":"https://drugoj00.github.io/phone-in-window-with-sound/","image":"https://drugoj00.github.io/phone-in-window-with-sound/social.png?v=11","description":"Android phone screen in a Windows window, with sound, mouse and keyboard. Free, built on scrcpy."}</script>
 <link rel="icon" href="icon.png">
 <style>
 :root{
@@ -84,14 +84,14 @@ button#copy{background:var(--accent);color:var(--accent-ink);border:0;border-rad
       </div>
     </div>
     <h1 data-i="h1">Your Android phone in a Windows window, with sound</h1>
-    <p class="lead" data-i="lead">See the real phone screen on your PC, click with the mouse, type on the keyboard and listen to the phone through the computer. Apps keep running on the phone, so banking apps and messengers behave as usual.</p>
+    <p class="lead" data-i="lead">See the real phone screen on your PC, click with the mouse, type on the keyboard and, if you like, listen to the phone through the computer. Apps keep running on the phone, so banking apps and messengers behave as usual.</p>
     <div class="btns">
       <a class="btn" id="dl" href="https://github.com/drugoj00/phone-in-window-with-sound/releases/latest" data-i="dl">Download for Windows</a>
       <a class="btn ghost" href="https://github.com/drugoj00/phone-in-window-with-sound" data-i="gh">View on GitHub</a>
       <a class="btn ghost" href="https://t.me/PhoneInWindowSound" data-i="tg">Telegram: news and help</a>
     </div>
-    <p class="small" data-i="dlnote">Current version: 7.0. PhoneInWindowWithSound-7.0.exe. Free. No internet needed on 64-bit Windows, administrator rights are optional. Windows 10 and 11.</p>
-    <p class="small" data-i="newnote">New in 7.0: the window fits the phone picture without black bars (also after rotation and reconnection); “Fit window to video” button in the icon row (next to “Rotate”); the phone restores its orientation and screen timeout after the connection is lost; quiet reconnection without error windows; the “Connection over the internet” wizard can turn another VPN off for the session.</p>
+    <p class="small" data-i="dlnote">Current version: 8.0. PhoneInWindowWithSound-8.0.exe. Free. No internet needed on 64-bit Windows, administrator rights are optional. Windows 10 and 11.</p>
+    <p class="small" data-i="newnote">New in 8.0: speaker button in the window strip: turns the phone sound on the computer on and off; by default the computer is silent and the sound stays on the phone, the choice is remembered for each device; checking for updates works even when GitHub temporarily refuses; the progress bar fills up as the work goes on.</p>
   </div>
 </header>
 
@@ -198,10 +198,10 @@ var I18N = {
     mp_h: "More programs", mp_t: "Smart Life for Windows", mp_d: "Control Smart Life (Tuya) sockets from a Windows window: QR sign-in, timers, scenes, schedules. Free.", mp_b: "Open the page",
     name: "Phone in Window with Sound",
     h1: "Your Android phone in a Windows window, with sound",
-    lead: "See the real phone screen on your PC, click with the mouse, type on the keyboard and listen to the phone through the computer. Apps keep running on the phone, so banking apps and messengers behave as usual.",
+    lead: "See the real phone screen on your PC, click with the mouse, type on the keyboard and, if you like, listen to the phone through the computer. Apps keep running on the phone, so banking apps and messengers behave as usual.",
     dl: "Download for Windows", gh: "View on GitHub", tg: "Telegram: news and help",
-    dlnote: "Current version: 7.0. PhoneInWindowWithSound-7.0.exe. Free. No internet needed on 64-bit Windows, administrator rights are optional. Windows 10 and 11.",
-    newnote: "New in 7.0: the window fits the phone picture without black bars (also after rotation and reconnection); “Fit window to video” button in the icon row (next to “Rotate”); the phone restores its orientation and screen timeout after the connection is lost; quiet reconnection without error windows; the “Connection over the internet” wizard can turn another VPN off for the session.",
+    dlnote: "Current version: 8.0. PhoneInWindowWithSound-8.0.exe. Free. No internet needed on 64-bit Windows, administrator rights are optional. Windows 10 and 11.",
+    newnote: "New in 8.0: speaker button in the window strip: turns the phone sound on the computer on and off; by default the computer is silent and the sound stays on the phone, the choice is remembered for each device; checking for updates works even when GitHub temporarily refuses; the progress bar fills up as the work goes on.",
     f_h: "What it does", s_h: "How it looks",
     s_c0: "The one desktop shortcut opens this window: choose a cable, Wi-Fi, Android 11+ or all phones; the list of phones opens beside the window. The tray icon, language, theme (auto, light, dark) and start with Windows are here too.",
     s_c1: "The installer: everything is inside, one click to install.",
@@ -220,7 +220,7 @@ var I18N = {
     f_note: "Phone in Window with Sound is an independent project built on scrcpy. Not affiliated with Genymobile or Google.",
     features: [
       ["Mouse and keyboard", "A click works as a tap, the wheel scrolls, and you can type straight into the phone's text fields."],
-      ["Phone sound on the computer", "Android 11 and newer out of the box, Android 10 through the small sndcpy app (installed automatically). No sound on Android 9 and older."],
+      ["Phone sound on the computer", "Turned on with the speaker button, by default the sound stays on the phone. Android 11 and newer out of the box, Android 10 through the small sndcpy app (installed automatically). No sound on Android 9 and older."],
       ["Six buttons beside the window", "Copy, Paste (text in any language), Rotate, Turn off screen, Tools and About / Support. The window opens in the same orientation as the connected phone."],
       ["Tools menu", "Screenshot, screen recording with sound, phone files, apps, install APK and Wi-Fi in one click. Drag an .apk file onto the window to install the app; any other file goes to the phone's “Download” folder."],
       ["The phone stays awake", "It does not fall asleep or lock while the window is open; the picture and sound don't drop out."],
@@ -255,10 +255,10 @@ var I18N = {
     mp_h: "Інші програми", mp_t: "Smart Life для Windows", mp_d: "Керуйте розетками Smart Life (Tuya) з вікна Windows: вхід за QR, таймери, сценарії, розклади. Безкоштовно.", mp_b: "Відкрити сторінку",
     name: "Телефон у вікні зі звуком",
     h1: "Твій Android-телефон у вікні Windows, зі звуком",
-    lead: "Справжній екран телефона на комп'ютері: клацай мишею, друкуй з клавіатури й слухай звук телефона через комп'ютер. Застосунки працюють на самому телефоні, тому банківські застосунки й месенджери поводяться як зазвичай.",
+    lead: "Справжній екран телефона на комп'ютері: клацай мишею, друкуй з клавіатури й за бажанням слухай звук телефона через комп'ютер. Застосунки працюють на самому телефоні, тому банківські застосунки й месенджери поводяться як зазвичай.",
     dl: "Завантажити для Windows", gh: "Сторінка на GitHub", tg: "Telegram: новини й допомога",
-    dlnote: "Поточна версія: 7.0. PhoneInWindowWithSound-7.0.exe. Безкоштовно. На 64-розрядній Windows інтернет не потрібен, права адміністратора не обов’язкові. Windows 10 і 11.",
-    newnote: "Нове в 7.0: вікно підганяється під картинку телефона без чорних смуг (і після повороту, і після повторного підключення); кнопка «Підігнати вікно під відео» в ряду значків (поруч із «Повернути»); після обриву зв’язку телефон сам повертає орієнтацію та час вимкнення екрана; тихе перепідключення без вікон з помилкою; майстер «Зв’язок через інтернет» може вимкнути чужий VPN на час сеансу.",
+    dlnote: "Поточна версія: 8.0. PhoneInWindowWithSound-8.0.exe. Безкоштовно. На 64-розрядній Windows інтернет не потрібен, права адміністратора не обов’язкові. Windows 10 і 11.",
+    newnote: "Нове в 8.0: кнопка з динаміком у смужці вікна: вмикає та вимикає звук телефона на комп’ютері; за замовчуванням комп’ютер мовчить, звук залишається на телефоні, вибір запам’ятовується для кожного пристрою; перевірка оновлень працює й тоді, коли GitHub тимчасово відмовляє; смужка прогресу заповнюється в міру виконання.",
     f_h: "Що вміє", s_h: "Як це виглядає",
     s_c0: "Єдиний ярлик на робочому столі відкриває це вікно: кабель, Wi-Fi, Android 11+ або всі телефони; список телефонів розкривається збоку вікна. Тут же значок у треї, мова, тема (авто, світла, темна) і запуск разом з Windows.",
     s_c1: "Інсталятор: усе вже всередині, встановлення одним натисканням.",
@@ -277,7 +277,7 @@ var I18N = {
     f_note: "Телефон у вікні зі звуком: незалежний проєкт на основі scrcpy. Не пов'язаний з Genymobile чи Google.",
     features: [
       ["Миша і клавіатура", "Клацання як дотик, колесо як прокручування, друк просто в поля телефона."],
-      ["Звук телефона на комп'ютері", "Android 11 і новіші одразу, Android 10 через маленький застосунок sndcpy (встановлюється сам). На Android 9 і старіших звуку немає."],
+      ["Звук телефона на комп'ютері", "Вмикається кнопкою з динаміком, за замовчуванням звук залишається на телефоні. Android 11 і новіші одразу, Android 10 через маленький застосунок sndcpy (встановлюється сам). На Android 9 і старіших звуку немає."],
       ["Шість кнопок біля вікна", "Копіювати, Вставити (текст будь-якою мовою), Повернути, Погасити екран, Інструменти і Про програму / Підтримати. Вікно відкривається в тій самій орієнтації, що й підключений телефон."],
       ["Меню «Інструменти»", "Знімок екрана, запис екрана зі звуком, файли телефона, застосунки, встановлення APK і Wi-Fi одним натисканням. Перетягни файл .apk на вікно: застосунок встановиться; будь-який інший файл потрапить у папку «Download» телефона."],
       ["Телефон не засинає", "Не засинає і не блокується, поки вікно відкрите; картинка і звук не зникають."],
@@ -312,10 +312,10 @@ var I18N = {
     mp_h: "Другие программы", mp_t: "Smart Life для Windows", mp_d: "Управляйте розетками Smart Life (Tuya) из окна Windows: вход по QR, таймеры, сценарии, расписания. Бесплатно.", mp_b: "Открыть страницу",
     name: "Телефон в окне со звуком",
     h1: "Твой Android-телефон в окне Windows, со звуком",
-    lead: "Настоящий экран телефона на компьютере: щёлкай мышью, печатай с клавиатуры и слушай звук телефона через компьютер. Приложения работают на самом телефоне, поэтому банковские приложения и мессенджеры ведут себя как обычно.",
+    lead: "Настоящий экран телефона на компьютере: щёлкай мышью, печатай с клавиатуры и по желанию слушай звук телефона через компьютер. Приложения работают на самом телефоне, поэтому банковские приложения и мессенджеры ведут себя как обычно.",
     dl: "Скачать для Windows", gh: "Страница на GitHub", tg: "Telegram: новости и помощь",
-    dlnote: "Текущая версия: 7.0. PhoneInWindowWithSound-7.0.exe. Бесплатно. На 64-разрядной Windows интернет не нужен, права администратора не обязательны. Windows 10 и 11.",
-    newnote: "Новое в 7.0: окно подгоняется под картинку телефона без чёрных полос (и после поворота, и после переподключения); кнопка «Подогнать окно под видео» в ряду значков (рядом с «Повернуть»); после обрыва связи телефон сам возвращает ориентацию и время гашения экрана; тихое переподключение без окон с ошибкой; мастер «Связь по интернету» может выключить чужой VPN на время сеанса.",
+    dlnote: "Текущая версия: 8.0. PhoneInWindowWithSound-8.0.exe. Бесплатно. На 64-разрядной Windows интернет не нужен, права администратора не обязательны. Windows 10 и 11.",
+    newnote: "Новое в 8.0: кнопка с динамиком в полоске окна: включает и выключает звук телефона на компьютере; по умолчанию компьютер молчит, звук остаётся на телефоне, выбор запоминается для каждого устройства; проверка обновлений работает и когда GitHub временно отказывает; полоска прогресса заполняется по мере выполнения.",
     f_h: "Что умеет", s_h: "Как это выглядит",
     s_c0: "Единственный ярлык на рабочем столе открывает это окно: кабель, Wi-Fi, Android 11+ или все телефоны; список телефонов раскрывается сбоку окна. Здесь же значок в трее, язык, тема (авто, светлая, тёмная) и запуск вместе с Windows.",
     s_c1: "Установщик: всё уже внутри, установка одним нажатием.",
@@ -334,7 +334,7 @@ var I18N = {
     f_note: "Телефон в окне со звуком: независимый проект на основе scrcpy. Не связан с Genymobile или Google.",
     features: [
       ["Мышь и клавиатура", "Щелчок как касание, колесо как прокрутка, печать прямо в поля телефона."],
-      ["Звук телефона на компьютере", "Android 11 и новее сразу, Android 10 через маленькое приложение sndcpy (ставится само). На Android 9 и старше звука нет."],
+      ["Звук телефона на компьютере", "Включается кнопкой с динамиком, по умолчанию звук остаётся на телефоне. Android 11 и новее сразу, Android 10 через маленькое приложение sndcpy (ставится само). На Android 9 и старше звука нет."],
       ["Шесть кнопок у окна", "Копировать, Вставить (текст на любом языке), Повернуть, Погасить экран, Инструменты и О программе / Поддержать. Окно открывается в той же ориентации, что и подключённый телефон."],
       ["Меню «Инструменты»", "Снимок экрана, запись экрана со звуком, файлы телефона, приложения, установка APK и Wi-Fi одним нажатием. Перетащи файл .apk на окно: приложение установится; любой другой файл попадёт в папку «Download» телефона."],
       ["Телефон не засыпает", "Не засыпает и не блокируется, пока окно открыто; картинка и звук не пропадают."],
