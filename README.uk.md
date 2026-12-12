@@ -12,9 +12,13 @@
 
 ## Завантажити
 
-**Поточна версія: 8.0.** **[Остання версія: PhoneInWindowWithSound-8.0.exe](https://github.com/drugoj00/phone-in-window-with-sound/releases/latest)** (розділ Assets). [Усі версії](https://github.com/drugoj00/phone-in-window-with-sound/releases).
+**Поточна версія: 9.0.** **[Остання версія: PhoneInWindowWithSound-9.0.exe](https://github.com/drugoj00/phone-in-window-with-sound/releases/latest)** (розділ Assets). [Усі версії](https://github.com/drugoj00/phone-in-window-with-sound/releases).
 
 В інсталяторі вже є scrcpy зі звуком, на 64-розрядній Windows інтернет для встановлення не потрібен (на 32-розрядній Windows і Windows на ARM64 інсталятор один раз завантажує scrcpy з github.com), права адміністратора не обов’язкові. Контрольну суму SHA-256 файлу вказано в описі кожного релізу. Інсталятор підходить для Windows 10 і 11. Програма працює українською, російською та англійською мовами й обирає мову за мовою Windows.
+
+## Що нового у версії 9.0
+
+Значок Tailscale біля годинника більше не з’являється сам після входу у Windows: увімкнути його можна пунктом меню значка програми
 
 ## Що нового у версії 8.0
 
